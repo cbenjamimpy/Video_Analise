@@ -1,6 +1,3 @@
-import importlib.metadata
-st.write({p: importlib.metadata.version(p) for p in ["streamlit", "opencv-python-headless", "pandas", "matplotlib"]})
-
 import os
 import tempfile
 
