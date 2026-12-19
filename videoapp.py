@@ -1,3 +1,11 @@
+import importlib.metadata
+
+for pkg in ["streamlit", "opencv-python-headless", "pandas", "matplotlib"]:
+    try:
+        print(f"VERSAO_DEPLOY {pkg}=={importlib.metadata.version(pkg)}")
+    except importlib.metadata.PackageNotFoundError:
+        print(f"VERSAO_DEPLOY {pkg}=nao_instalado")
+
 import os
 import tempfile
 
